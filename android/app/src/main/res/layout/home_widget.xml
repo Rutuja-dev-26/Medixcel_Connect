@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="@android:color/white">
+
+    <!-- Header Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="top"
+    android:layout_marginBottom="12dp">
+
+    <!-- App Icon -->
+    <ImageView
+        android:id="@+id/app_icon"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:src="@mipmap/appicon"
+        android:contentDescription="App Icon"
+        android:layout_marginEnd="10dp" />
+
+    <!-- Center Section -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="start">
+
+        <!-- Today Date -->
+        <TextView
+            android:id="@+id/today_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Today, Thu 15 Oct"
+            android:textColor="#000"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <!-- Doctor + Clinic on same line -->
+        <TextView
+            android:id="@+id/doctor_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dr. Rohit Chavan, Doctor Clinic"
+            android:textColor="#555"
+            android:textSize="12sp"
+            android:layout_marginTop="2dp" />
+    </LinearLayout>
+
+    <!-- Rounded Blue Add Icon (center vertical only) -->
+    <ImageView
+        android:id="@+id/add_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_add_white_24dp"
+        android:contentDescription="Add Icon"
+        android:background="@drawable/blue_circle_bg"
+        android:layout_marginStart="10dp"
+        android:padding="2dp"
+        android:layout_gravity="center_vertical" /> <!-- THIS MAKES IT CENTERED VERTICALLY -->
+</LinearLayout>
+
+
+
+    <!-- Appointment List -->
+    <ListView
+        android:id="@+id/appointmentsList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@null"
+        android:dividerHeight="0dp"
+        android:scrollbars="none"
+        android:descendantFocusability="blocksDescendants" />
+
+</LinearLayout>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/appointment_row"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:gravity="center_vertical"
+    android:background="@android:color/transparent"
+    android:layout_marginStart="6dp"
+    android:layout_marginEnd="6dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="4dp">
+
+    <LinearLayout
+        android:id="@+id/row_bar"
+        android:layout_width="4dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#4CAF50"
+        android:layout_marginEnd="0dp" />
+
+    <!-- Time column -->
+    <LinearLayout
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginEnd="0dp">
+
+
+        <!-- Appointment Time -->
+        <TextView
+            android:id="@+id/row_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="09:00 AM"
+            android:textColor="#000"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Patient Info (name, gender/age, and type in one line) -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/row_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="John Doe"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:textSize="14sp"
+            android:layout_marginEnd="2dp" />
+
+        <TextView
+            android:id="@+id/row_age_gender"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="(M/26)"
+            android:textColor="#666"
+            android:textSize="13sp"
+            android:layout_marginEnd="3dp" />
+
+        <TextView
+            android:id="@+id/row_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Follow-up"
+            android:textColor="#444"
+            android:textSize="13sp"
+            android:ellipsize="end"
+            android:singleLine="true" />
+    </LinearLayout>
+
+    <!-- Videocam Icon -->
+    <ImageView
+        android:id="@+id/row_video"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:src="@drawable/ic_video"
+        android:tint="#333333"
+        android:visibility="gone"
+        android:layout_marginStart="8dp"/>
+
+    <!-- Green Tick -->
+<!--    <ImageView-->
+<!--        android:id="@+id/row_tick"-->
+<!--        android:layout_width="18dp"-->
+<!--        android:layout_height="18dp"-->
+<!--        android:src="@drawable/ic_check_green"-->
+<!--        android:visibility="gone"-->
+<!--        android:layout_marginStart="8dp"/>-->
+</LinearLayout>
